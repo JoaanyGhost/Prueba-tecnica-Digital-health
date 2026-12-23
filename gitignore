@@ -1,0 +1,32 @@
+# .NET / ASP.NET Core
+bin/
+obj/
+out/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Visual Studio Code workspace settings (optional)
+.vscode/
+
+# User-specific settings and local secrets
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+.env
+.env.*
+
+# Test results and coverage
+TestResults/
+coverage/
+coverage.*
+
+# NuGet packages
+*.nupkg
+*.snupkg
+
+# OS files
+.DS_Store
+Thumbs.db
